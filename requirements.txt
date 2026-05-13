@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn==0.32.0
+scikit-learn==1.6.1
+lightgbm==4.5.0
+pandas==2.2.3
+numpy==2.0.2
+python-multipart==0.0.9
+imbalanced-learn==0.13.0
+joblib==1.5.3
+httpx
+pytest
+mlflow
+shap
+evidently
+streamlit
+matplotlib
+seaborn
